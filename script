@@ -1,0 +1,348 @@
+--[=[
+ d888b  db    db d888888b      .d888b.      db      db    db  .d8b.  
+88' Y8b 88    88   `88'        VP  `8D      88      88    88 d8' `8b 
+88      88    88    88            odD'      88      88    88 88ooo88 
+88  ooo 88    88    88          .88'        88      88    88 88~~~88 
+88. ~8~ 88b  d88   .88.        j88.         88booo. 88b  d88 88   88    @uniquadev
+ Y888P  ~Y8888P' Y888888P      888888D      Y88888P ~Y8888P' YP   YP  CONVERTER 
+]=]
+
+-- Instances: 10 | Scripts: 4 | Modules: 0 | Tags: 0
+local G2L = {};
+
+-- StarterGui.Reborn_By_c00lkidd
+G2L["1"] = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"));
+G2L["1"]["Name"] = [[Reborn_By_c00lkidd]];
+G2L["1"]["ZIndexBehavior"] = Enum.ZIndexBehavior.Sibling;
+G2L["1"]["ResetOnSpawn"] = false;
+
+
+-- StarterGui.Reborn_By_c00lkidd.Fly
+G2L["2"] = Instance.new("TextButton", G2L["1"]);
+G2L["2"]["TextWrapped"] = true;
+G2L["2"]["BorderSizePixel"] = 0;
+G2L["2"]["TextSize"] = 14;
+G2L["2"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["2"]["BackgroundColor3"] = Color3.fromRGB(35, 255, 0);
+G2L["2"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["2"]["Size"] = UDim2.new(0, 63, 0, 37);
+G2L["2"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["2"]["Text"] = [[Fly]];
+G2L["2"]["Name"] = [[Fly]];
+G2L["2"]["Position"] = UDim2.new(0.89213, 0, 0.55934, 0);
+
+
+-- StarterGui.Reborn_By_c00lkidd.Fly.LocalScript
+G2L["3"] = Instance.new("LocalScript", G2L["2"]);
+
+
+
+-- StarterGui.Reborn_By_c00lkidd.Noclip
+G2L["4"] = Instance.new("TextButton", G2L["1"]);
+G2L["4"]["TextWrapped"] = true;
+G2L["4"]["BorderSizePixel"] = 0;
+G2L["4"]["TextSize"] = 14;
+G2L["4"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["4"]["BackgroundColor3"] = Color3.fromRGB(35, 255, 0);
+G2L["4"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["4"]["Size"] = UDim2.new(0, 63, 0, 37);
+G2L["4"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["4"]["Text"] = [[Noclip]];
+G2L["4"]["Name"] = [[Noclip]];
+G2L["4"]["Position"] = UDim2.new(0.89213, 0, 0.61995, 0);
+
+
+-- StarterGui.Reborn_By_c00lkidd.Noclip.LocalScript
+G2L["5"] = Instance.new("LocalScript", G2L["4"]);
+
+
+
+-- StarterGui.Reborn_By_c00lkidd.InfJump
+G2L["6"] = Instance.new("TextButton", G2L["1"]);
+G2L["6"]["TextWrapped"] = true;
+G2L["6"]["BorderSizePixel"] = 0;
+G2L["6"]["TextSize"] = 14;
+G2L["6"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["6"]["BackgroundColor3"] = Color3.fromRGB(35, 255, 0);
+G2L["6"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["6"]["Size"] = UDim2.new(0, 63, 0, 37);
+G2L["6"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["6"]["Text"] = [[Inf Jump]];
+G2L["6"]["Name"] = [[InfJump]];
+G2L["6"]["Position"] = UDim2.new(0.89213, 0, 0.67803, 0);
+
+
+-- StarterGui.Reborn_By_c00lkidd.InfJump.LocalScript
+G2L["7"] = Instance.new("LocalScript", G2L["6"]);
+
+
+
+-- StarterGui.Reborn_By_c00lkidd.Title
+G2L["8"] = Instance.new("TextLabel", G2L["1"]);
+G2L["8"]["BorderSizePixel"] = 0;
+G2L["8"]["TextSize"] = 14;
+G2L["8"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["8"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["8"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["8"]["BackgroundTransparency"] = 1;
+G2L["8"]["Size"] = UDim2.new(0, 63, 0, 50);
+G2L["8"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["8"]["Text"] = [[FE c00lgui (by tehc00lkidd)]];
+G2L["8"]["Name"] = [[Title]];
+G2L["8"]["Position"] = UDim2.new(0.89213, 0, 0.48359, 0);
+
+
+-- StarterGui.Reborn_By_c00lkidd.Walkspeed
+G2L["9"] = Instance.new("TextBox", G2L["1"]);
+G2L["9"]["Name"] = [[Walkspeed]];
+G2L["9"]["BorderSizePixel"] = 0;
+G2L["9"]["TextSize"] = 14;
+G2L["9"]["TextColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["9"]["BackgroundColor3"] = Color3.fromRGB(35, 255, 0);
+G2L["9"]["FontFace"] = Font.new([[rbxasset://fonts/families/SourceSansPro.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["9"]["PlaceholderText"] = [[Walkspeed]];
+G2L["9"]["Size"] = UDim2.new(0, 63, 0, 37);
+G2L["9"]["Position"] = UDim2.new(0.89213, 0, 0.73485, 0);
+G2L["9"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["9"]["Text"] = [[Walkspeed]];
+
+
+-- StarterGui.Reborn_By_c00lkidd.Walkspeed.LocalScript
+G2L["a"] = Instance.new("LocalScript", G2L["9"]);
+
+
+
+-- StarterGui.Reborn_By_c00lkidd.Fly.LocalScript
+local function C_3()
+local script = G2L["3"];
+	local Players = game:GetService("Players")
+	local UIS = game:GetService("UserInputService")
+	local RunService = game:GetService("RunService")
+	local workspace = workspace
+	
+	local player = Players.LocalPlayer
+	local cam = workspace.CurrentCamera
+	local button = script.Parent
+	local SPEED = 100
+	local flying = false
+	local state = {W=false, A=false, S=false, D=false, Up=false, Down=false}
+	local order = {}
+	
+	local char = player.Character or player.CharacterAdded:Wait()
+	local hrp = char:WaitForChild("HumanoidRootPart")
+	local humanoid = char:WaitForChild("Humanoid")
+	
+	local bv, bg, vf, attach
+	
+	local function makeControllers()
+		attach = Instance.new("Attachment")
+		attach.Parent = hrp
+		bv = Instance.new("BodyVelocity")
+		bv.MaxForce = Vector3.new(1e6, 1e6, 1e6)
+		bv.P = 1e4
+		bv.Velocity = Vector3.zero
+		bv.Parent = hrp
+		bg = Instance.new("BodyGyro")
+		bg.MaxTorque = Vector3.new(1e6, 1e6, 1e6)
+		bg.P = 1e4
+		bg.CFrame = hrp.CFrame
+		bg.Parent = hrp
+		vf = Instance.new("VectorForce")
+		vf.Attachment0 = attach
+		vf.RelativeTo = Enum.ActuatorRelativeTo.World
+		vf.Force = Vector3.new(0, hrp:GetMass() * workspace.Gravity, 0)
+		vf.Parent = hrp
+	end
+	
+	local function clearControllers()
+		if bv then bv:Destroy() bv = nil end
+		if bg then bg:Destroy() bg = nil end
+		if vf then vf:Destroy() vf = nil end
+		if attach then attach:Destroy() attach = nil end
+	end
+	
+	player.CharacterAdded:Connect(function(c)
+		char = c
+		hrp = c:WaitForChild("HumanoidRootPart")
+		humanoid = c:WaitForChild("Humanoid")
+		clearControllers()
+	end)
+	
+	button.MouseButton1Click:Connect(function()
+		flying = not flying
+		humanoid.PlatformStand = flying
+		if flying then makeControllers() else clearControllers() end
+	end)
+	
+	local function pushOrder(k)
+		table.insert(order, k)
+	end
+	
+	local function removeFromOrder(k)
+		for i = #order, 1, -1 do
+			if order[i] == k then
+				table.remove(order, i)
+			end
+		end
+	end
+	
+	UIS.InputBegan:Connect(function(i,g)
+		if g then return end
+		local k = i.KeyCode
+		if k == Enum.KeyCode.W then state.W = true pushOrder("W") end
+		if k == Enum.KeyCode.A then state.A = true pushOrder("A") end
+		if k == Enum.KeyCode.S then state.S = true pushOrder("S") end
+		if k == Enum.KeyCode.D then state.D = true pushOrder("D") end
+		if k == Enum.KeyCode.Space then state.Up = true pushOrder("Up") end
+		if k == Enum.KeyCode.LeftControl or k == Enum.KeyCode.C then state.Down = true pushOrder("Down") end
+	end)
+	
+	UIS.InputEnded:Connect(function(i,g)
+		if g then return end
+		local k = i.KeyCode
+		if k == Enum.KeyCode.W then state.W = false removeFromOrder("W") end
+		if k == Enum.KeyCode.A then state.A = false removeFromOrder("A") end
+		if k == Enum.KeyCode.S then state.S = false removeFromOrder("S") end
+		if k == Enum.KeyCode.D then state.D = false removeFromOrder("D") end
+		if k == Enum.KeyCode.Space then state.Up = false removeFromOrder("Up") end
+		if k == Enum.KeyCode.LeftControl or k == Enum.KeyCode.C then state.Down = false removeFromOrder("Down") end
+	end)
+	
+	RunService.RenderStepped:Connect(function()
+		if not flying or not hrp or not bv or not bg or not vf then return end
+		local dir = Vector3.zero
+		local chosen
+		for i = #order, 1, -1 do
+			local key = order[i]
+			if key == "W" and state.W then chosen = "W" break end
+			if key == "S" and state.S then chosen = "S" break end
+			if key == "A" and state.A then chosen = "A" break end
+			if key == "D" and state.D then chosen = "D" break end
+			if key == "Up" and state.Up then chosen = "Up" break end
+			if key == "Down" and state.Down then chosen = "Down" break end
+		end
+		local camCF = cam.CFrame
+		local look = camCF.LookVector
+		local right = camCF.RightVector
+		local upV = Vector3.new(0,1,0)
+		if chosen == "W" then dir = look
+		elseif chosen == "S" then dir = -look
+		elseif chosen == "A" then dir = -right
+		elseif chosen == "D" then dir = right
+		elseif chosen == "Up" then dir = upV
+		elseif chosen == "Down" then dir = -upV
+		end
+		if dir.Magnitude > 0 then
+			bv.Velocity = dir.Unit * SPEED
+		else
+			bv.Velocity = Vector3.zero
+		end
+		bg.CFrame = CFrame.lookAt(hrp.Position, hrp.Position + camCF.LookVector)
+		if vf and attach then vf.Force = Vector3.new(0, hrp:GetMass() * workspace.Gravity, 0) end
+	end)
+	
+end;
+task.spawn(C_3);
+-- StarterGui.Reborn_By_c00lkidd.Noclip.LocalScript
+local function C_5()
+local script = G2L["5"];
+	local RunService = game:GetService("RunService")
+	local p = game.Players.LocalPlayer
+	local b = script.Parent
+	local c = p.Character or p.CharacterAdded:Wait()
+	local nc = false
+	local conn
+	local originalCollides = {}
+	
+	local function start()
+		originalCollides = {}
+		for _, part in pairs(c:GetDescendants()) do
+			if part:IsA("BasePart") then
+				originalCollides[part] = part.CanCollide
+				part.CanCollide = false
+			end
+		end
+		conn = RunService.Stepped:Connect(function()
+			for part, _ in pairs(originalCollides) do
+				if part and part.Parent then
+					part.CanCollide = false
+				end
+			end
+		end)
+	end
+	
+	local function stop()
+		if conn then
+			conn:Disconnect()
+			conn = nil
+		end
+		for part, collide in pairs(originalCollides) do
+			if part and part.Parent then
+				part.CanCollide = collide
+			end
+		end
+		originalCollides = {}
+	end
+	
+	p.CharacterAdded:Connect(function(ch)
+		c = ch
+		if nc then
+			start()
+		end
+	end)
+	
+	b.MouseButton1Click:Connect(function()
+		nc = not nc
+		if nc then start() else stop() end
+	end)
+	
+end;
+task.spawn(C_5);
+-- StarterGui.Reborn_By_c00lkidd.InfJump.LocalScript
+local function C_7()
+local script = G2L["7"];
+	local button = script.Parent
+	local player = game.Players.LocalPlayer
+	local character = player.Character or player.CharacterAdded:Wait()
+	local humanoid = character:WaitForChild("Humanoid")
+	
+	local infJump = false
+	
+	button.MouseButton1Click:Connect(function()
+		infJump = not infJump
+	end)
+	
+	game:GetService("UserInputService").JumpRequest:Connect(function()
+		if infJump and humanoid and character then
+			humanoid:ChangeState(Enum.HumanoidStateType.Jumping)
+		end
+	end)
+	
+end;
+task.spawn(C_7);
+-- StarterGui.Reborn_By_c00lkidd.Walkspeed.LocalScript
+local function C_a()
+local script = G2L["a"];
+	local player = game.Players.LocalPlayer
+	local textbox = script.Parent
+	local character = player.Character or player.CharacterAdded:Wait()
+	local humanoid = character:WaitForChild("Humanoid")
+	
+	player.CharacterAdded:Connect(function(c)
+		character = c
+		humanoid = character:WaitForChild("Humanoid")
+	end)
+	
+	textbox.FocusLost:Connect(function(enterPressed)
+		if enterPressed then
+			local value = tonumber(textbox.Text)
+			if value and value >= 1 and value <= 10000000000000000000000 then
+				humanoid.WalkSpeed = value
+			end
+		end
+	end)
+	
+end;
+task.spawn(C_a);
+
+return G2L["1"], require;
